@@ -27,7 +27,7 @@ SNAKE_SEGMENTS = [
 BAR_HEIGHT = 6
 BAR_RADIUS = 3
 BAR_Y = 138
-BAR_SCALE_X = 0.62  # compact progress bar (~526px wide instead of full ~849px)
+BAR_SCALE_X = 0.32  # short progress bar (~272px wide instead of full ~849px)
 
 
 def parse_s0_keyframes(css: str) -> list[tuple[float, float, float]]:
