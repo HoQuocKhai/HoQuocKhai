@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 22" width="900" height="22" role="presentation">
+  <defs>
+    <linearGradient id="divTrack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0" />
+      <stop offset="18%" stop-color="#2563EB" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="82%" stop-color="#2563EB" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="divPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="1" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="divGlow" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .pulse-beam {
+      animation: glide 5.5s ease-in-out infinite;
+    }
+    .center-node {
+      transform-origin: 450px 11px;
+      animation: nodeBreathe 3.2s ease-in-out infinite;
+    }
+    @keyframes glide {
+      0%   { transform: translateX(-180px); opacity: 0; }
+      15%  { opacity: 0.95; }
+      85%  { opacity: 0.95; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @keyframes nodeBreathe {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50%      { transform: scale(1.25); opacity: 1; }
+    }
+  </style>
+
+  <rect x="16" y="10.25" width="868" height="1.5" rx="0.75" fill="url(#divTrack)" />
+  <rect class="pulse-beam" x="0" y="9.8" width="160" height="2.4" rx="1.2" fill="url(#divPulse)" filter="url(#divGlow)" />
+
+  <g class="center-node" filter="url(#divGlow)">
+    <polygon points="450,5 456,11 450,17 444,11" fill="#38BDF8" />
+    <polygon points="450,7.5 453.5,11 450,14.5 446.5,11" fill="#E0F2FE" />
+  </g>
+</svg>
