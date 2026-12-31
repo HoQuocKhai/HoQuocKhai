@@ -17,12 +17,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate green dark contribution snake
+      - name: Generate white snake on green contribution grid
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#39d353&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+
+      - name: Extend white snake length and style compact rounded progress bar
+        run: python3 scripts/customize-snake.py dist/github-contribution-grid-snake-dark.svg
 
       - name: Push snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
