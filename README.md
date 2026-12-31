@@ -1,12 +1,12 @@
 ![Ho Quoc Khai — IT Student at PTIT HCM and Full-Stack Developer](./assets/banner.svg)
 
-## About Me
+## about me
 
-I'm **Ho Quoc Khai** (Hồ Quốc Khải), an IT student at **PTIT HCM** and a **Full-Stack Developer**.
+i'm **ho quoc khai** (hồ quốc khải), an it student at **ptit hcm** and a **full-stack developer**.
 
-- **Focus:** Web Development, Java, DevOps, System Design, and Applied AI
-- **Goals:** Building scalable full-stack applications, strengthening backend, DevOps, and system design fundamentals, and applying AI to practical projects
-- **Workflow:** I like automating repetitive dev tasks — for example, I built [`TOOL-auto-push-git`](https://github.com/HoQuocKhai/TOOL-auto-push-git) to automate Git commit-and-push routines
+- **focus:** web development, java, devops, system design, and applied ai
+- **goals:** building scalable full-stack applications, strengthening backend, devops, and system design fundamentals, and applying ai to practical projects
+- **workflow:** i like automating repetitive dev tasks — for example, i built [`TOOL-auto-push-git`](https://github.com/HoQuocKhai/TOOL-auto-push-git) to automate git commit-and-push routines
 
 ## Tech Stack
 
