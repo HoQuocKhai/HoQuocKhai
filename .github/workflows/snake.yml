@@ -1,14 +1,9 @@
-name: Generate Contribution Snake
+name: Contribution Snake
 
 on:
-  # Run automatically every day at 00:00 UTC
   schedule:
-    - cron: "0 0 * * *"
-
-  # Allow manual execution from the GitHub Actions tab
+    - cron: '0 12 * * *' # Daily at 12:00 UTC
   workflow_dispatch:
-
-  # Run automatically whenever commits are pushed to main
   push:
     branches:
       - main
@@ -19,18 +14,17 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
     steps:
-      - name: Generate Blue & Indigo contribution snake SVGs
+      - uses: actions/checkout@v4
+
+      - name: Generate monochrome dark contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#4f46e5&color_dots=#e2e8f0,#bfdbfe,#60a5fa,#3b82f6,#4f46e5
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#1e3a8a,#2563eb,#4f46e5,#818cf8
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#161616,#333333,#5c5c5c,#999999,#f0f0f0
 
-      - name: Push generated SVGs to the output branch
+      - name: Push snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
