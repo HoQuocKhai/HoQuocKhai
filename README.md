@@ -2,11 +2,11 @@
 
 ## about me
 
-i'm **ho quoc khai** (hồ quốc khải), an it student at **ptit hcm** and a **full-stack developer**.
+i'm ho quoc khai (hồ quốc khải), an it student at ptit hcm and a full-stack developer.
 
-\- **focus:** web development, java, devops, system design, and applied ai<br>
-\- **goals:** building scalable full-stack applications, strengthening backend, devops, and system design fundamentals, and applying ai to practical projects<br>
-\- **workflow:** i like automating repetitive dev tasks — for example, i built [`TOOL-auto-push-git`](https://github.com/HoQuocKhai/TOOL-auto-push-git) to automate git commit-and-push routines
+\- focus: web development, java, devops, system design, and applied ai<br>
+\- goals: building scalable full-stack applications, strengthening backend, devops, and system design fundamentals, and applying ai to practical projects<br>
+\- workflow: i like automating repetitive dev tasks — for example, i built [tool-auto-push-git](https://github.com/HoQuocKhai/TOOL-auto-push-git) to automate git commit-and-push routines
 
 ## Tech Stack
 
